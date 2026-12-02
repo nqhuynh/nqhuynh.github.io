@@ -3,6 +3,8 @@ project:
   output-dir: docs
   resources:
     - "tip_china.pdf"   # Unlisted NBER chapter
+    - "tip_NBER.pdf"    # Unlisted NBER chapter
+    - "nber2026.pdf"    # NBER 2026 slides (TIPS), nghiemhuynh.com/nber2026.pdf
     - "one-more-thing/**"
     - "sea2026.pdf"   # SEA 2026 slides (CFH), nghiemhuynh.com/sea2026.pdf
   post-render:
