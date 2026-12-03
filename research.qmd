@@ -12,6 +12,18 @@ format:
 ## Working Papers
 
 ```{=html}
+<style>
+/* Journal status line (e.g. revise and resubmit). Lives in this page, not in
+   styles.css, so a browser holding an old copy of styles.css still shows it
+   right. Own line under the coauthors, site accent at regular weight. */
+.paper-list .paper-status {
+  color: #8b4049;
+  font-weight: 400;
+  font-size: 0.95rem;
+  margin: -0.2rem 0 0.4rem 0;
+  line-height: 1.5;
+}
+</style>
 <ol class="paper-list">
 
 <li class="paper-entry" id="paper-srb">
