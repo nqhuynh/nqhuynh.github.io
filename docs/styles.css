@@ -429,3 +429,14 @@ pre {
   font-size: 0.85rem;
   line-height: 1.4;
 }
+
+/* Journal status line (e.g. revise and resubmit). Own line under the
+   coauthors, in the site accent at regular weight: the only maroon in the
+   paper list at rest, so it is the one thing that stands out. */
+.paper-status {
+  color: var(--accent);
+  font-weight: 400;
+  font-size: 0.95rem;
+  margin: -0.2rem 0 0.4rem 0;
+  line-height: 1.5;
+}
