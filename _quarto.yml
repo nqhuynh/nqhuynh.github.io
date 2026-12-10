@@ -6,6 +6,7 @@ project:
     - "tip_NBER.pdf"        # Unlisted NBER chapter
     - "NBER-TIPS-2026.pdf"  # NBER 2026 slides (TIPS), nghiemhuynh.com/NBER-TIPS-2026.pdf
     - "CFH-slides-2026.pdf" # Unlisted CFH slides, nghiemhuynh.com/CFH-slides-2026.pdf
+    - "ntu.pdf"             # Unlisted NTU seminar slides (Dec 10, 2026), nghiemhuynh.com/ntu.pdf
     - "one-more-thing/**"
   post-render:
     - cp CNAME docs/CNAME
